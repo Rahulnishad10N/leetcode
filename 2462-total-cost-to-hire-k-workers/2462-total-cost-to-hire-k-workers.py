@@ -21,14 +21,28 @@ class Solution:
 
         while k > 0:
 
-            if not right or (left and left[0] <= right[0]):
+            if left and right:
+                if left[0] <= right[0]:
+                    ans += heapq.heappop(left)
+
+                    if i <= j:
+                        heapq.heappush(left, costs[i])
+                        i += 1
+                else:
+                    ans += heapq.heappop(right)
+
+                    if i <= j:
+                        heapq.heappush(right, costs[j])
+                        j -= 1
+
+            elif left:  # Only left has elements
                 ans += heapq.heappop(left)
 
                 if i <= j:
                     heapq.heappush(left, costs[i])
                     i += 1
 
-            else:
+            else:  # Only right has elements
                 ans += heapq.heappop(right)
 
                 if i <= j:
