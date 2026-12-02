@@ -48,6 +48,7 @@
 | [1710-maximum-units-on-a-truck](https://github.com/Rahulnishad10N/leetcode/tree/master/1710-maximum-units-on-a-truck) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Rahulnishad10N/leetcode/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Rahulnishad10N/leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
+| [2140-solving-questions-with-brainpower](https://github.com/Rahulnishad10N/leetcode/tree/master/2140-solving-questions-with-brainpower) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Rahulnishad10N/leetcode/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Rahulnishad10N/leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/Rahulnishad10N/leetcode/tree/master/2462-total-cost-to-hire-k-workers) |
@@ -189,6 +190,7 @@
 | [0931-minimum-falling-path-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0931-minimum-falling-path-sum) |
 | [0983-minimum-cost-for-tickets](https://github.com/Rahulnishad10N/leetcode/tree/master/0983-minimum-cost-for-tickets) |
 | [1137-n-th-tribonacci-number](https://github.com/Rahulnishad10N/leetcode/tree/master/1137-n-th-tribonacci-number) |
+| [2140-solving-questions-with-brainpower](https://github.com/Rahulnishad10N/leetcode/tree/master/2140-solving-questions-with-brainpower) |
 ## Memoization
 |  |
 | ------- |
