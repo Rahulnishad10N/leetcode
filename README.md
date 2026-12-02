@@ -13,6 +13,7 @@
 | [0119-pascals-triangle-ii](https://github.com/Rahulnishad10N/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/Rahulnishad10N/leetcode/tree/master/0120-triangle) |
 | [0130-surrounded-regions](https://github.com/Rahulnishad10N/leetcode/tree/master/0130-surrounded-regions) |
+| [0139-word-break](https://github.com/Rahulnishad10N/leetcode/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Rahulnishad10N/leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Rahulnishad10N/leetcode/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/Rahulnishad10N/leetcode/tree/master/0213-house-robber-ii) |
@@ -57,6 +58,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0001-two-sum) |
+| [0139-word-break](https://github.com/Rahulnishad10N/leetcode/tree/master/0139-word-break) |
 | [0347-top-k-frequent-elements](https://github.com/Rahulnishad10N/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0409-longest-palindrome](https://github.com/Rahulnishad10N/leetcode/tree/master/0409-longest-palindrome) |
 | [0451-sort-characters-by-frequency](https://github.com/Rahulnishad10N/leetcode/tree/master/0451-sort-characters-by-frequency) |
@@ -176,6 +178,7 @@
 | [0118-pascals-triangle](https://github.com/Rahulnishad10N/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Rahulnishad10N/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/Rahulnishad10N/leetcode/tree/master/0120-triangle) |
+| [0139-word-break](https://github.com/Rahulnishad10N/leetcode/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Rahulnishad10N/leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Rahulnishad10N/leetcode/tree/master/0213-house-robber-ii) |
 | [0279-perfect-squares](https://github.com/Rahulnishad10N/leetcode/tree/master/0279-perfect-squares) |
@@ -195,6 +198,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Rahulnishad10N/leetcode/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/Rahulnishad10N/leetcode/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/Rahulnishad10N/leetcode/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/Rahulnishad10N/leetcode/tree/master/1137-n-th-tribonacci-number) |
 ## Graph Coloring
@@ -264,6 +268,7 @@
 |  |
 | ------- |
 | [0091-decode-ways](https://github.com/Rahulnishad10N/leetcode/tree/master/0091-decode-ways) |
+| [0139-word-break](https://github.com/Rahulnishad10N/leetcode/tree/master/0139-word-break) |
 | [0409-longest-palindrome](https://github.com/Rahulnishad10N/leetcode/tree/master/0409-longest-palindrome) |
 | [0451-sort-characters-by-frequency](https://github.com/Rahulnishad10N/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/Rahulnishad10N/leetcode/tree/master/0692-top-k-frequent-words) |
@@ -358,6 +363,7 @@
 ## Trie
 |  |
 | ------- |
+| [0139-word-break](https://github.com/Rahulnishad10N/leetcode/tree/master/0139-word-break) |
 | [0692-top-k-frequent-words](https://github.com/Rahulnishad10N/leetcode/tree/master/0692-top-k-frequent-words) |
 ## Binary Search
 |  |
@@ -398,4 +404,8 @@
 | ------- |
 | [0279-perfect-squares](https://github.com/Rahulnishad10N/leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Rahulnishad10N/leetcode/tree/master/0322-coin-change) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Rahulnishad10N/leetcode/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
