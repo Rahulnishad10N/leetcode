@@ -164,6 +164,7 @@
 | [0070-climbing-stairs](https://github.com/Rahulnishad10N/leetcode/tree/master/0070-climbing-stairs) |
 | [0279-perfect-squares](https://github.com/Rahulnishad10N/leetcode/tree/master/0279-perfect-squares) |
 | [0509-fibonacci-number](https://github.com/Rahulnishad10N/leetcode/tree/master/0509-fibonacci-number) |
+| [0837-new-21-game](https://github.com/Rahulnishad10N/leetcode/tree/master/0837-new-21-game) |
 | [0973-k-closest-points-to-origin](https://github.com/Rahulnishad10N/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [0976-largest-perimeter-triangle](https://github.com/Rahulnishad10N/leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1137-n-th-tribonacci-number](https://github.com/Rahulnishad10N/leetcode/tree/master/1137-n-th-tribonacci-number) |
@@ -190,6 +191,7 @@
 | [0542-01-matrix](https://github.com/Rahulnishad10N/leetcode/tree/master/0542-01-matrix) |
 | [0740-delete-and-earn](https://github.com/Rahulnishad10N/leetcode/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/Rahulnishad10N/leetcode/tree/master/0746-min-cost-climbing-stairs) |
+| [0837-new-21-game](https://github.com/Rahulnishad10N/leetcode/tree/master/0837-new-21-game) |
 | [0931-minimum-falling-path-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0931-minimum-falling-path-sum) |
 | [0983-minimum-cost-for-tickets](https://github.com/Rahulnishad10N/leetcode/tree/master/0983-minimum-cost-for-tickets) |
 | [1137-n-th-tribonacci-number](https://github.com/Rahulnishad10N/leetcode/tree/master/1137-n-th-tribonacci-number) |
@@ -373,6 +375,7 @@
 |  |
 | ------- |
 | [0658-find-k-closest-elements](https://github.com/Rahulnishad10N/leetcode/tree/master/0658-find-k-closest-elements) |
+| [0837-new-21-game](https://github.com/Rahulnishad10N/leetcode/tree/master/0837-new-21-game) |
 ## Tree
 |  |
 | ------- |
@@ -408,4 +411,8 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/Rahulnishad10N/leetcode/tree/master/0139-word-break) |
+## Probability and Statistics
+|  |
+| ------- |
+| [0837-new-21-game](https://github.com/Rahulnishad10N/leetcode/tree/master/0837-new-21-game) |
 <!---LeetCode Topics End-->
