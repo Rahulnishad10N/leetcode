@@ -84,6 +84,7 @@
 | ------- |
 | [0130-surrounded-regions](https://github.com/Rahulnishad10N/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Rahulnishad10N/leetcode/tree/master/0200-number-of-islands) |
+| [0279-perfect-squares](https://github.com/Rahulnishad10N/leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Rahulnishad10N/leetcode/tree/master/0322-coin-change) |
 | [0463-island-perimeter](https://github.com/Rahulnishad10N/leetcode/tree/master/0463-island-perimeter) |
 | [0542-01-matrix](https://github.com/Rahulnishad10N/leetcode/tree/master/0542-01-matrix) |
@@ -156,6 +157,7 @@
 | ------- |
 | [0062-unique-paths](https://github.com/Rahulnishad10N/leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Rahulnishad10N/leetcode/tree/master/0070-climbing-stairs) |
+| [0279-perfect-squares](https://github.com/Rahulnishad10N/leetcode/tree/master/0279-perfect-squares) |
 | [0509-fibonacci-number](https://github.com/Rahulnishad10N/leetcode/tree/master/0509-fibonacci-number) |
 | [0973-k-closest-points-to-origin](https://github.com/Rahulnishad10N/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [0976-largest-perimeter-triangle](https://github.com/Rahulnishad10N/leetcode/tree/master/0976-largest-perimeter-triangle) |
@@ -173,6 +175,7 @@
 | [0120-triangle](https://github.com/Rahulnishad10N/leetcode/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/Rahulnishad10N/leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Rahulnishad10N/leetcode/tree/master/0213-house-robber-ii) |
+| [0279-perfect-squares](https://github.com/Rahulnishad10N/leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Rahulnishad10N/leetcode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Rahulnishad10N/leetcode/tree/master/0435-non-overlapping-intervals) |
@@ -244,6 +247,7 @@
 ## Knapsack Problem
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/Rahulnishad10N/leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Rahulnishad10N/leetcode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0416-partition-equal-subset-sum) |
 ## 0-1 Knapsack
@@ -386,5 +390,6 @@
 ## Complete Knapsack
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/Rahulnishad10N/leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Rahulnishad10N/leetcode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
