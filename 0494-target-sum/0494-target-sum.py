@@ -1,25 +1,34 @@
+
 class Solution:
     def findTargetSumWays(self, nums: list[int], target: int) -> int:
-        n=len(nums)
-        dp={}
+        n = len(nums)
+        S = sum(nums)
+        offset = S
+        width = 2 * S + 1
 
-        def solve(i,target):
-            if i==n:
-                if target==0:
-                    return 1
-                return 0    
-            if (i,target) in dp:
-                return dp[(i,target)]
-            pos=solve(i+1,target-nums[i])
-            neg=solve(i+1,target+nums[i])
+        if abs(target) > S:
+            return 0
 
-            dp[(i,target)]= neg+pos
-            return dp[(i,target)]
+        dp = [[-1 for _ in range(width)] for _ in range(n+1)]
 
-        return solve(0,target)
+        def solve(i, rem):
 
+            if i == n:
+                return 1 if rem == 0 else 0
 
+            idx = rem + offset
 
-      
-        
-        
+            if idx < 0 or idx >= width:
+                return 0
+
+            if dp[i][idx] != -1:
+                return dp[i][idx]
+
+            pos = solve(i + 1, rem - nums[i])
+            neg = solve(i + 1, rem + nums[i])
+
+            dp[i][idx] = pos + neg
+
+            return dp[i][idx]
+
+        return solve(0, target)
