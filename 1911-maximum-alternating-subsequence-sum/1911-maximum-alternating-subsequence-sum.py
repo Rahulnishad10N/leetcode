@@ -6,7 +6,6 @@ class Solution:
         dp[1]=0
 
         for i in range(n-1,-1,-1):
-            curr=[0,0]
             for prev in range(1,-1,-1):
 
                 nottake=dp[prev]
@@ -16,8 +15,7 @@ class Solution:
                 else:
                     take=nums[i]+dp[0]
 
-                curr[prev]= max(nottake,take)
-            dp=curr    
+                dp[prev]= max(nottake,take)    
 
 
 
