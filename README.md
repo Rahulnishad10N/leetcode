@@ -26,6 +26,7 @@
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Rahulnishad10N/leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/Rahulnishad10N/leetcode/tree/master/0455-assign-cookies) |
 | [0463-island-perimeter](https://github.com/Rahulnishad10N/leetcode/tree/master/0463-island-perimeter) |
+| [0494-target-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0494-target-sum) |
 | [0542-01-matrix](https://github.com/Rahulnishad10N/leetcode/tree/master/0542-01-matrix) |
 | [0605-can-place-flowers](https://github.com/Rahulnishad10N/leetcode/tree/master/0605-can-place-flowers) |
 | [0658-find-k-closest-elements](https://github.com/Rahulnishad10N/leetcode/tree/master/0658-find-k-closest-elements) |
@@ -135,6 +136,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0494-target-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0494-target-sum) |
 | [0797-all-paths-from-source-to-target](https://github.com/Rahulnishad10N/leetcode/tree/master/0797-all-paths-from-source-to-target) |
 ## Directed Acyclic Graph
 |  |
@@ -187,6 +189,7 @@
 | [0377-combination-sum-iv](https://github.com/Rahulnishad10N/leetcode/tree/master/0377-combination-sum-iv) |
 | [0416-partition-equal-subset-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Rahulnishad10N/leetcode/tree/master/0435-non-overlapping-intervals) |
+| [0494-target-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Rahulnishad10N/leetcode/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/Rahulnishad10N/leetcode/tree/master/0542-01-matrix) |
 | [0740-delete-and-earn](https://github.com/Rahulnishad10N/leetcode/tree/master/0740-delete-and-earn) |
@@ -262,10 +265,12 @@
 | [0279-perfect-squares](https://github.com/Rahulnishad10N/leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Rahulnishad10N/leetcode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0494-target-sum) |
 ## String
 |  |
 | ------- |
