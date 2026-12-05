@@ -57,6 +57,7 @@
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Rahulnishad10N/leetcode/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Rahulnishad10N/leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/Rahulnishad10N/leetcode/tree/master/2462-total-cost-to-hire-k-workers) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/Rahulnishad10N/leetcode/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Rahulnishad10N/leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Hash Table
 |  |
@@ -70,6 +71,7 @@
 | [0740-delete-and-earn](https://github.com/Rahulnishad10N/leetcode/tree/master/0740-delete-and-earn) |
 | [0997-find-the-town-judge](https://github.com/Rahulnishad10N/leetcode/tree/master/0997-find-the-town-judge) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Rahulnishad10N/leetcode/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/Rahulnishad10N/leetcode/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -205,6 +207,7 @@
 | [1137-n-th-tribonacci-number](https://github.com/Rahulnishad10N/leetcode/tree/master/1137-n-th-tribonacci-number) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [2140-solving-questions-with-brainpower](https://github.com/Rahulnishad10N/leetcode/tree/master/2140-solving-questions-with-brainpower) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/Rahulnishad10N/leetcode/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Memoization
 |  |
 | ------- |
@@ -230,6 +233,7 @@
 | [0692-top-k-frequent-words](https://github.com/Rahulnishad10N/leetcode/tree/master/0692-top-k-frequent-words) |
 | [1267-count-servers-that-communicate](https://github.com/Rahulnishad10N/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Rahulnishad10N/leetcode/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/Rahulnishad10N/leetcode/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Topological Sort
 |  |
 | ------- |
@@ -304,6 +308,7 @@
 | [0986-interval-list-intersections](https://github.com/Rahulnishad10N/leetcode/tree/master/0986-interval-list-intersections) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Rahulnishad10N/leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/Rahulnishad10N/leetcode/tree/master/2462-total-cost-to-hire-k-workers) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/Rahulnishad10N/leetcode/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Rahulnishad10N/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
@@ -323,6 +328,7 @@
 | [1710-maximum-units-on-a-truck](https://github.com/Rahulnishad10N/leetcode/tree/master/1710-maximum-units-on-a-truck) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Rahulnishad10N/leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Rahulnishad10N/leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/Rahulnishad10N/leetcode/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Quicksort
 |  |
 | ------- |
@@ -389,6 +395,7 @@
 |  |
 | ------- |
 | [0658-find-k-closest-elements](https://github.com/Rahulnishad10N/leetcode/tree/master/0658-find-k-closest-elements) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/Rahulnishad10N/leetcode/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Sliding Window
 |  |
 | ------- |
