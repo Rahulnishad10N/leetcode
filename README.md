@@ -52,6 +52,7 @@
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Rahulnishad10N/leetcode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1254-number-of-closed-islands](https://github.com/Rahulnishad10N/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Rahulnishad10N/leetcode/tree/master/1267-count-servers-that-communicate) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Rahulnishad10N/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1710-maximum-units-on-a-truck](https://github.com/Rahulnishad10N/leetcode/tree/master/1710-maximum-units-on-a-truck) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Rahulnishad10N/leetcode/tree/master/1962-remove-stones-to-minimize-the-total) |
@@ -167,6 +168,7 @@
 | [1020-number-of-enclaves](https://github.com/Rahulnishad10N/leetcode/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Rahulnishad10N/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Rahulnishad10N/leetcode/tree/master/1267-count-servers-that-communicate) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Rahulnishad10N/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Rahulnishad10N/leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Math
 |  |
@@ -334,6 +336,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/Rahulnishad10N/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [0976-largest-perimeter-triangle](https://github.com/Rahulnishad10N/leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Rahulnishad10N/leetcode/tree/master/1235-maximum-profit-in-job-scheduling) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Rahulnishad10N/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1710-maximum-units-on-a-truck](https://github.com/Rahulnishad10N/leetcode/tree/master/1710-maximum-units-on-a-truck) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Rahulnishad10N/leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Rahulnishad10N/leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -371,6 +374,7 @@
 | [0703-kth-largest-element-in-a-stream](https://github.com/Rahulnishad10N/leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0973-k-closest-points-to-origin](https://github.com/Rahulnishad10N/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/Rahulnishad10N/leetcode/tree/master/1046-last-stone-weight) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Rahulnishad10N/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Rahulnishad10N/leetcode/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Rahulnishad10N/leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/Rahulnishad10N/leetcode/tree/master/2462-total-cost-to-hire-k-workers) |
@@ -406,6 +410,7 @@
 | ------- |
 | [0658-find-k-closest-elements](https://github.com/Rahulnishad10N/leetcode/tree/master/0658-find-k-closest-elements) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Rahulnishad10N/leetcode/tree/master/1235-maximum-profit-in-job-scheduling) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Rahulnishad10N/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/Rahulnishad10N/leetcode/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Sliding Window
 |  |
