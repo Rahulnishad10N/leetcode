@@ -53,6 +53,7 @@
 | [1254-number-of-closed-islands](https://github.com/Rahulnishad10N/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Rahulnishad10N/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Rahulnishad10N/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [1383-maximum-performance-of-a-team](https://github.com/Rahulnishad10N/leetcode/tree/master/1383-maximum-performance-of-a-team) |
 | [1710-maximum-units-on-a-truck](https://github.com/Rahulnishad10N/leetcode/tree/master/1710-maximum-units-on-a-truck) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Rahulnishad10N/leetcode/tree/master/1962-remove-stones-to-minimize-the-total) |
@@ -266,6 +267,7 @@
 | [0605-can-place-flowers](https://github.com/Rahulnishad10N/leetcode/tree/master/0605-can-place-flowers) |
 | [0942-di-string-match](https://github.com/Rahulnishad10N/leetcode/tree/master/0942-di-string-match) |
 | [0976-largest-perimeter-triangle](https://github.com/Rahulnishad10N/leetcode/tree/master/0976-largest-perimeter-triangle) |
+| [1383-maximum-performance-of-a-team](https://github.com/Rahulnishad10N/leetcode/tree/master/1383-maximum-performance-of-a-team) |
 | [1710-maximum-units-on-a-truck](https://github.com/Rahulnishad10N/leetcode/tree/master/1710-maximum-units-on-a-truck) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Rahulnishad10N/leetcode/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2027-minimum-moves-to-convert-string](https://github.com/Rahulnishad10N/leetcode/tree/master/2027-minimum-moves-to-convert-string) |
@@ -339,6 +341,7 @@
 | [0976-largest-perimeter-triangle](https://github.com/Rahulnishad10N/leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Rahulnishad10N/leetcode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Rahulnishad10N/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [1383-maximum-performance-of-a-team](https://github.com/Rahulnishad10N/leetcode/tree/master/1383-maximum-performance-of-a-team) |
 | [1710-maximum-units-on-a-truck](https://github.com/Rahulnishad10N/leetcode/tree/master/1710-maximum-units-on-a-truck) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Rahulnishad10N/leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Rahulnishad10N/leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -378,6 +381,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/Rahulnishad10N/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/Rahulnishad10N/leetcode/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Rahulnishad10N/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [1383-maximum-performance-of-a-team](https://github.com/Rahulnishad10N/leetcode/tree/master/1383-maximum-performance-of-a-team) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Rahulnishad10N/leetcode/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Rahulnishad10N/leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/Rahulnishad10N/leetcode/tree/master/2462-total-cost-to-hire-k-workers) |
