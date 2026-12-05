@@ -60,6 +60,7 @@
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Rahulnishad10N/leetcode/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Rahulnishad10N/leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/Rahulnishad10N/leetcode/tree/master/2462-total-cost-to-hire-k-workers) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/Rahulnishad10N/leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/Rahulnishad10N/leetcode/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Rahulnishad10N/leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Hash Table
@@ -373,6 +374,7 @@
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Rahulnishad10N/leetcode/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Rahulnishad10N/leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/Rahulnishad10N/leetcode/tree/master/2462-total-cost-to-hire-k-workers) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/Rahulnishad10N/leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Quickselect
 |  |
 | ------- |
@@ -436,6 +438,7 @@
 |  |
 | ------- |
 | [2462-total-cost-to-hire-k-workers](https://github.com/Rahulnishad10N/leetcode/tree/master/2462-total-cost-to-hire-k-workers) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/Rahulnishad10N/leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Complete Knapsack
 |  |
 | ------- |
