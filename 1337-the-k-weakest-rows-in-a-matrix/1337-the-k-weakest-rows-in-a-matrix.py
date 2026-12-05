@@ -23,13 +23,17 @@ class Solution:
 
         for i in range(m):
             soldier=bs(mat[i])
-            heapq.heappush(heap,(soldier,i))
+            heapq.heappush(heap,(-soldier,-i))
+            if len(heap)>k:
+                heapq.heappop(heap)
 
-        ans=[]
-        while k:
+        ans=[0 for _ in range(k)]
+        j=k-1
+        while heap:
             soldier,idx=heapq.heappop(heap)
-            ans.append(idx)
-            k-=1
+            ans[j]=-idx
+            j-=1
+ 
 
         return ans        
         
