@@ -1,0 +1,35 @@
+class Solution:
+    def kWeakestRows(self, mat: list[list[int]], k: int) -> list[int]:
+        heap=[]
+
+        m=len(mat)
+        n=len(mat[0])
+
+        def bs(arr):
+            l=0
+            h=len(arr)-1
+            ans=0
+            
+            while l<=h:
+                mid=l+(h-l)//2
+
+                if arr[mid]==1:
+                    ans=mid+1
+                    l=mid+1
+                else:
+                    h=mid-1
+
+            return ans            
+
+        for i in range(m):
+            soldier=bs(mat[i])
+            heapq.heappush(heap,(soldier,i))
+
+        ans=[]
+        while k:
+            soldier,idx=heapq.heappop(heap)
+            ans.append(idx)
+            k-=1
+
+        return ans        
+        
