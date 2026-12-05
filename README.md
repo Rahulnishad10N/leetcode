@@ -49,6 +49,7 @@
 | [1043-partition-array-for-maximum-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/1043-partition-array-for-maximum-sum) |
 | [1046-last-stone-weight](https://github.com/Rahulnishad10N/leetcode/tree/master/1046-last-stone-weight) |
 | [1049-last-stone-weight-ii](https://github.com/Rahulnishad10N/leetcode/tree/master/1049-last-stone-weight-ii) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/Rahulnishad10N/leetcode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1254-number-of-closed-islands](https://github.com/Rahulnishad10N/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Rahulnishad10N/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1710-maximum-units-on-a-truck](https://github.com/Rahulnishad10N/leetcode/tree/master/1710-maximum-units-on-a-truck) |
@@ -209,6 +210,7 @@
 | [1043-partition-array-for-maximum-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/1043-partition-array-for-maximum-sum) |
 | [1049-last-stone-weight-ii](https://github.com/Rahulnishad10N/leetcode/tree/master/1049-last-stone-weight-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/Rahulnishad10N/leetcode/tree/master/1137-n-th-tribonacci-number) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/Rahulnishad10N/leetcode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [2140-solving-questions-with-brainpower](https://github.com/Rahulnishad10N/leetcode/tree/master/2140-solving-questions-with-brainpower) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/Rahulnishad10N/leetcode/tree/master/3186-maximum-total-damage-with-spell-casting) |
@@ -330,6 +332,7 @@
 | [0692-top-k-frequent-words](https://github.com/Rahulnishad10N/leetcode/tree/master/0692-top-k-frequent-words) |
 | [0973-k-closest-points-to-origin](https://github.com/Rahulnishad10N/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [0976-largest-perimeter-triangle](https://github.com/Rahulnishad10N/leetcode/tree/master/0976-largest-perimeter-triangle) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/Rahulnishad10N/leetcode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1710-maximum-units-on-a-truck](https://github.com/Rahulnishad10N/leetcode/tree/master/1710-maximum-units-on-a-truck) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Rahulnishad10N/leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Rahulnishad10N/leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -400,6 +403,7 @@
 |  |
 | ------- |
 | [0658-find-k-closest-elements](https://github.com/Rahulnishad10N/leetcode/tree/master/0658-find-k-closest-elements) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/Rahulnishad10N/leetcode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/Rahulnishad10N/leetcode/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Sliding Window
 |  |
