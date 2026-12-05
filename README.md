@@ -26,6 +26,7 @@
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Rahulnishad10N/leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/Rahulnishad10N/leetcode/tree/master/0455-assign-cookies) |
 | [0463-island-perimeter](https://github.com/Rahulnishad10N/leetcode/tree/master/0463-island-perimeter) |
+| [0474-ones-and-zeroes](https://github.com/Rahulnishad10N/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0494-target-sum) |
 | [0542-01-matrix](https://github.com/Rahulnishad10N/leetcode/tree/master/0542-01-matrix) |
 | [0605-can-place-flowers](https://github.com/Rahulnishad10N/leetcode/tree/master/0605-can-place-flowers) |
@@ -190,6 +191,7 @@
 | [0377-combination-sum-iv](https://github.com/Rahulnishad10N/leetcode/tree/master/0377-combination-sum-iv) |
 | [0416-partition-equal-subset-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Rahulnishad10N/leetcode/tree/master/0435-non-overlapping-intervals) |
+| [0474-ones-and-zeroes](https://github.com/Rahulnishad10N/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Rahulnishad10N/leetcode/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/Rahulnishad10N/leetcode/tree/master/0542-01-matrix) |
@@ -267,11 +269,13 @@
 | [0279-perfect-squares](https://github.com/Rahulnishad10N/leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Rahulnishad10N/leetcode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/Rahulnishad10N/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/Rahulnishad10N/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0494-target-sum) |
 ## String
 |  |
@@ -280,6 +284,7 @@
 | [0139-word-break](https://github.com/Rahulnishad10N/leetcode/tree/master/0139-word-break) |
 | [0409-longest-palindrome](https://github.com/Rahulnishad10N/leetcode/tree/master/0409-longest-palindrome) |
 | [0451-sort-characters-by-frequency](https://github.com/Rahulnishad10N/leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0474-ones-and-zeroes](https://github.com/Rahulnishad10N/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0692-top-k-frequent-words](https://github.com/Rahulnishad10N/leetcode/tree/master/0692-top-k-frequent-words) |
 | [0942-di-string-match](https://github.com/Rahulnishad10N/leetcode/tree/master/0942-di-string-match) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Rahulnishad10N/leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
