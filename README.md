@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0001-two-sum) |
+| [0046-permutations](https://github.com/Rahulnishad10N/leetcode/tree/master/0046-permutations) |
 | [0056-merge-intervals](https://github.com/Rahulnishad10N/leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/Rahulnishad10N/leetcode/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/Rahulnishad10N/leetcode/tree/master/0063-unique-paths-ii) |
@@ -149,6 +150,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/Rahulnishad10N/leetcode/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/Rahulnishad10N/leetcode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Rahulnishad10N/leetcode/tree/master/0078-subsets) |
 | [0494-target-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0494-target-sum) |
