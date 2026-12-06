@@ -9,6 +9,7 @@
 | [0057-insert-interval](https://github.com/Rahulnishad10N/leetcode/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/Rahulnishad10N/leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0064-minimum-path-sum) |
+| [0078-subsets](https://github.com/Rahulnishad10N/leetcode/tree/master/0078-subsets) |
 | [0118-pascals-triangle](https://github.com/Rahulnishad10N/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Rahulnishad10N/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/Rahulnishad10N/leetcode/tree/master/0120-triangle) |
@@ -148,6 +149,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Rahulnishad10N/leetcode/tree/master/0078-subsets) |
 | [0494-target-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0494-target-sum) |
 | [0797-all-paths-from-source-to-target](https://github.com/Rahulnishad10N/leetcode/tree/master/0797-all-paths-from-source-to-target) |
 ## Directed Acyclic Graph
@@ -466,4 +468,8 @@
 |  |
 | ------- |
 | [0837-new-21-game](https://github.com/Rahulnishad10N/leetcode/tree/master/0837-new-21-game) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Rahulnishad10N/leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
