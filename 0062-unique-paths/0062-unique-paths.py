@@ -1,18 +1,17 @@
 class Solution:
     def uniquePaths(self, m: int, n: int) -> int:
-        dp=[0 for _ in range(n)]
 
-        for i in range(m):
-            for j in range(n):
-                if i==0 and j==0:
-                    dp[j]=1
-                else:
-                    up=0
-                    left=0
-                    if i>0:
-                        up=dp[j]
-                    if j>0:
-                        left=dp[j-1]
-                    dp[j]=(up+left)
+        dp = [1 for _ in range(n)]
 
-        return  dp[n-1]              
+        for i in range(m-2, -1, -1):
+            for j in range(n-1, -1, -1):
+                right = 0
+                if j+1 < n:
+                    right = dp[j+1]
+
+                down = dp[j]
+
+                dp[j] = right + down
+
+
+        return dp[0]
