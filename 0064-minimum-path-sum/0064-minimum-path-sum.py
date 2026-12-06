@@ -2,20 +2,25 @@ class Solution:
     def minPathSum(self, grid: list[list[int]]) -> int:
         m=len(grid)
         n=len(grid[0])
+
         dp=[0 for _ in range(n)]
+        dp[n-1]=grid[m-1][n-1]
 
-        for i in range(m):
-            for j in range(n):
-                if i==0 and j==0:
-                    dp[j]=grid[i][j]
-                else:
-                    up=float('inf')
-                    left=float('inf')
-                    if i>0:
-                         up=grid[i][j]+dp[j]
-                    if j>0:
-                        left=grid[i][j]+dp[j-1]
-                    dp[j]=min(up,left)
+        for i in range(m-1,-1,-1):
+            for j in range(n-1,-1,-1):
+                if i==m-1 and j==n-1:
+                    continue
+                right=float('inf')
+                if j+1<n:
+                    right=grid[i][j]+dp[j+1]
 
-        return dp[n-1]             
+                down=float("inf")
+
+                if i+1<m:
+                    down=grid[i][j]+dp[j]
+
+                dp[j]= min(right,down)    
+
+
+        return dp[0]                
         
