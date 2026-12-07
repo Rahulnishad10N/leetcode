@@ -1,35 +1,32 @@
 class Solution:
     def minFallingPathSum(self, matrix: list[list[int]]) -> int:
+        n=len(matrix)
 
-        m = len(matrix)
-        n = len(matrix[0])
-        prev= [0 for _ in range(n)]
+        dp=[float("inf") for _ in range(n)]
 
-        for i in range(m):
-            curr= [0 for _ in range(n)]
+        for j in range(n):
+            dp[j]=matrix[n-1][j]
 
-            for j in range(n):
-                if i == 0:
-                    curr[j] = matrix[i][j]
-                else:
-                    up = float('inf')
-                    upleft = float('inf')
-                    upright = float('inf')
+        for i in range(n-2,-1,-1):
+            rvalue=float("inf")    
+            for j in range(n-1,-1,-1):
+                diagleft=float("inf")
+                if j-1>=0:
+                    diagleft=matrix[i][j]+dp[j-1]
 
-                    up = matrix[i][j] + prev[j]
+                down=matrix[i][j]+dp[j]
 
-                    if j-1 >= 0:
-                        upleft = matrix[i][j] + prev[j-1]
+                diagright=float("inf")
+                if j+1<n:
+                    diagright=matrix[i][j]+rvalue
 
-                    if j+1 < n:
-                        upright = matrix[i][j] + prev[j+1]
+                rvalue=dp[j]    
+                dp[j]= min(diagleft,down,diagright)         
+     
 
-                    curr[j] = min(up, min(upleft, upright))
-            prev=curr        
+        ans=float("inf")
 
-        ans = float('inf')
-
-        for i in range(n):
-            ans = min(ans, prev[i])
+        for j in range(n):
+            ans=min(ans,dp[j])
 
         return ans
