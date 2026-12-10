@@ -160,6 +160,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Rahulnishad10N/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/Rahulnishad10N/leetcode/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Rahulnishad10N/leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Rahulnishad10N/leetcode/tree/master/0046-permutations) |
@@ -208,6 +209,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Rahulnishad10N/leetcode/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/Rahulnishad10N/leetcode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Rahulnishad10N/leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0064-minimum-path-sum) |
@@ -326,6 +328,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Rahulnishad10N/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/Rahulnishad10N/leetcode/tree/master/0022-generate-parentheses) |
 | [0091-decode-ways](https://github.com/Rahulnishad10N/leetcode/tree/master/0091-decode-ways) |
 | [0139-word-break](https://github.com/Rahulnishad10N/leetcode/tree/master/0139-word-break) |
 | [0409-longest-palindrome](https://github.com/Rahulnishad10N/leetcode/tree/master/0409-longest-palindrome) |
@@ -498,4 +501,8 @@
 | [0078-subsets](https://github.com/Rahulnishad10N/leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Rahulnishad10N/leetcode/tree/master/0090-subsets-ii) |
 | [0491-non-decreasing-subsequences](https://github.com/Rahulnishad10N/leetcode/tree/master/0491-non-decreasing-subsequences) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/Rahulnishad10N/leetcode/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
