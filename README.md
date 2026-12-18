@@ -38,6 +38,7 @@
 | [0491-non-decreasing-subsequences](https://github.com/Rahulnishad10N/leetcode/tree/master/0491-non-decreasing-subsequences) |
 | [0494-target-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/Rahulnishad10N/leetcode/tree/master/0518-coin-change-ii) |
+| [0526-beautiful-arrangement](https://github.com/Rahulnishad10N/leetcode/tree/master/0526-beautiful-arrangement) |
 | [0542-01-matrix](https://github.com/Rahulnishad10N/leetcode/tree/master/0542-01-matrix) |
 | [0605-can-place-flowers](https://github.com/Rahulnishad10N/leetcode/tree/master/0605-can-place-flowers) |
 | [0658-find-k-closest-elements](https://github.com/Rahulnishad10N/leetcode/tree/master/0658-find-k-closest-elements) |
@@ -176,6 +177,7 @@
 | [0216-combination-sum-iii](https://github.com/Rahulnishad10N/leetcode/tree/master/0216-combination-sum-iii) |
 | [0491-non-decreasing-subsequences](https://github.com/Rahulnishad10N/leetcode/tree/master/0491-non-decreasing-subsequences) |
 | [0494-target-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0494-target-sum) |
+| [0526-beautiful-arrangement](https://github.com/Rahulnishad10N/leetcode/tree/master/0526-beautiful-arrangement) |
 | [0797-all-paths-from-source-to-target](https://github.com/Rahulnishad10N/leetcode/tree/master/0797-all-paths-from-source-to-target) |
 | [1079-letter-tile-possibilities](https://github.com/Rahulnishad10N/leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/Rahulnishad10N/leetcode/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
@@ -239,6 +241,7 @@
 | [0494-target-sum](https://github.com/Rahulnishad10N/leetcode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Rahulnishad10N/leetcode/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/Rahulnishad10N/leetcode/tree/master/0518-coin-change-ii) |
+| [0526-beautiful-arrangement](https://github.com/Rahulnishad10N/leetcode/tree/master/0526-beautiful-arrangement) |
 | [0542-01-matrix](https://github.com/Rahulnishad10N/leetcode/tree/master/0542-01-matrix) |
 | [0740-delete-and-earn](https://github.com/Rahulnishad10N/leetcode/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/Rahulnishad10N/leetcode/tree/master/0746-min-cost-climbing-stairs) |
@@ -516,6 +519,7 @@
 | [0078-subsets](https://github.com/Rahulnishad10N/leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Rahulnishad10N/leetcode/tree/master/0090-subsets-ii) |
 | [0491-non-decreasing-subsequences](https://github.com/Rahulnishad10N/leetcode/tree/master/0491-non-decreasing-subsequences) |
+| [0526-beautiful-arrangement](https://github.com/Rahulnishad10N/leetcode/tree/master/0526-beautiful-arrangement) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/Rahulnishad10N/leetcode/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 ## Bracket Sequences
 |  |
@@ -525,4 +529,8 @@
 |  |
 | ------- |
 | [0956-tallest-billboard](https://github.com/Rahulnishad10N/leetcode/tree/master/0956-tallest-billboard) |
+## Bitmask
+|  |
+| ------- |
+| [0526-beautiful-arrangement](https://github.com/Rahulnishad10N/leetcode/tree/master/0526-beautiful-arrangement) |
 <!---LeetCode Topics End-->
