@@ -130,6 +130,7 @@
 | [0802-find-eventual-safe-states](https://github.com/Rahulnishad10N/leetcode/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/Rahulnishad10N/leetcode/tree/master/0841-keys-and-rooms) |
 | [0886-possible-bipartition](https://github.com/Rahulnishad10N/leetcode/tree/master/0886-possible-bipartition) |
+| [0967-numbers-with-same-consecutive-differences](https://github.com/Rahulnishad10N/leetcode/tree/master/0967-numbers-with-same-consecutive-differences) |
 | [0994-rotting-oranges](https://github.com/Rahulnishad10N/leetcode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Rahulnishad10N/leetcode/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Rahulnishad10N/leetcode/tree/master/1254-number-of-closed-islands) |
@@ -180,6 +181,7 @@
 | [0526-beautiful-arrangement](https://github.com/Rahulnishad10N/leetcode/tree/master/0526-beautiful-arrangement) |
 | [0784-letter-case-permutation](https://github.com/Rahulnishad10N/leetcode/tree/master/0784-letter-case-permutation) |
 | [0797-all-paths-from-source-to-target](https://github.com/Rahulnishad10N/leetcode/tree/master/0797-all-paths-from-source-to-target) |
+| [0967-numbers-with-same-consecutive-differences](https://github.com/Rahulnishad10N/leetcode/tree/master/0967-numbers-with-same-consecutive-differences) |
 | [1079-letter-tile-possibilities](https://github.com/Rahulnishad10N/leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/Rahulnishad10N/leetcode/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 ## Directed Acyclic Graph
