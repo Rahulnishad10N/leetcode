@@ -184,6 +184,7 @@
 | [0967-numbers-with-same-consecutive-differences](https://github.com/Rahulnishad10N/leetcode/tree/master/0967-numbers-with-same-consecutive-differences) |
 | [1079-letter-tile-possibilities](https://github.com/Rahulnishad10N/leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/Rahulnishad10N/leetcode/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
+| [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/Rahulnishad10N/leetcode/tree/master/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -359,6 +360,7 @@
 | [0942-di-string-match](https://github.com/Rahulnishad10N/leetcode/tree/master/0942-di-string-match) |
 | [1079-letter-tile-possibilities](https://github.com/Rahulnishad10N/leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/Rahulnishad10N/leetcode/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
+| [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/Rahulnishad10N/leetcode/tree/master/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Rahulnishad10N/leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2027-minimum-moves-to-convert-string](https://github.com/Rahulnishad10N/leetcode/tree/master/2027-minimum-moves-to-convert-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Rahulnishad10N/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
