@@ -1,11 +1,6 @@
 
 class Solution:
     def getHappyString(self, n: int, k: int) -> str:
-        mp = {
-            "0": "a",
-            "1": "b",
-            "2": "c"
-        }
 
         res = ""
         path = []
@@ -13,9 +8,6 @@ class Solution:
 
         def solve(pos, prev):
             nonlocal res, count
-
-            if res:
-                return
 
             if pos == n:
                 if count == k:
@@ -25,13 +17,15 @@ class Solution:
                 count += 1
                 return
 
-            for i in range(3):
-                char = mp[str(i)]
+            for i in "abc":
+                char = i
 
                 if char != prev:
                     path.append(char)
                     solve(pos + 1, char)
                     path.pop()
+                    if res:
+                        return 
 
         solve(0, "")
         return res
