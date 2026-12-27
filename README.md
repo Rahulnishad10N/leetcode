@@ -540,4 +540,8 @@
 |  |
 | ------- |
 | [0526-beautiful-arrangement](https://github.com/Rahulnishad10N/leetcode/tree/master/0526-beautiful-arrangement) |
+## Database
+|  |
+| ------- |
+| [0595-big-countries](https://github.com/Rahulnishad10N/leetcode/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
