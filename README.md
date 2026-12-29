@@ -545,6 +545,7 @@
 | ------- |
 | [0175-combine-two-tables](https://github.com/Rahulnishad10N/leetcode/tree/master/0175-combine-two-tables) |
 | [0183-customers-who-never-order](https://github.com/Rahulnishad10N/leetcode/tree/master/0183-customers-who-never-order) |
+| [0570-managers-with-at-least-5-direct-reports](https://github.com/Rahulnishad10N/leetcode/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0577-employee-bonus](https://github.com/Rahulnishad10N/leetcode/tree/master/0577-employee-bonus) |
 | [0584-find-customer-referee](https://github.com/Rahulnishad10N/leetcode/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/Rahulnishad10N/leetcode/tree/master/0595-big-countries) |
